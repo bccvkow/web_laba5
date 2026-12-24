@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<!-- metoda https://knureigs.github.io/itech/lb/ITech1_Web/index.html 
+
+Калькулятор, що представляє собою набір кнопок для введення цифр та обрання операції 
+(додавання, віднімання, множення, поділ), поле для виразу, 
+що обчислюється 
+(формується шляхом натискання на відповідні кнопки на сторінці), 
+поле для виведення результату.
+-->
+
+<head>
+    <title>Laba 3</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+
+    <h1>KALKULATORRR</h1>
+</head>
+
+
+
+<body >
+  <div class="calc">
+
+  <textarea textmode="multiline" id="hist" class="display" placeholder="0" readonly></textarea>
+  <input type="text" id="exp" class="display" placeholder="0" readonly>
+  <input type="text" id="res" class="display" placeholder="Result" readonly>
+
+  <div class="buttons">
+    <button></button>
+    
+    <button onclick="clearAll()" class="span-2">C</button>
+    <button onclick="backspace()">⌫</button>
+    <button onclick="append('/')">/</button>
+
+    <button onclick="append('7')">7</button>
+    <button onclick="append('8')">8</button>
+    <button onclick="append('9')">9</button>
+    <button onclick="append('*')">*</button>
+
+    <button onclick="append('4')">4</button>
+    <button onclick="append('5')">5</button>
+    <button onclick="append('6')">6</button>
+    <button onclick="append('-')">-</button>
+
+    <button onclick="append('1')">1</button>
+    <button onclick="append('2')">2</button>
+    <button onclick="append('3')">3</button>
+    <button onclick="append('+')">+</button>
+
+    <button></button>
+    <button onclick="append('0')" class="span-2">0</button>
+    <button onclick="append('.')">.</button>
+    <button onclick="calculate()">=</button>
+  </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
