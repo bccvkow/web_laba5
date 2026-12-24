@@ -1,15 +1,16 @@
 /*vars for colours from the ppalette */
 :root {
-  --green0: rgb(18, 20, 22);
-  --grey0: #767b91ff;
-  --white0: #e8eddfff;
-  --red0: #c84630ff;
-  --blue0: #3c91e6ff;
+  --blue0: #0E1428;
+  --green0: #7B9E89;
+  --white0: #AD91A3;
+  --white1:#A7ADC6;
+  --orange0: #F18805;
+  --red0: #F0A202;
 }
 
 body {
 
-  background-color: var(--green0);
+  background-color: var(--blue0);
   color: var(--white0);
   margin: 30px;
   font-family:Georgia, 'Times New Roman', Times, serif;
@@ -18,7 +19,15 @@ body {
 p {
   font-size: 18px;
 }
+table{
+  border-collapse: collapse;
 
+}
+table, th, td {
+  padding: 5px;
+  border: 1px solid var(--white1);
+  color: var(--white1);
+}
 .calc { 
   width: 260px; 
   padding: 15px; 
